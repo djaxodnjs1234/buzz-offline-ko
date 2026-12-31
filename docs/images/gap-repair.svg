@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 236" width="960" height="236" role="img" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
+<title>1차 전사에서 빠진 영어 두 문장이 보완 후 채워진 타임라인</title>
+<rect x="0.5" y="0.5" width="959" height="235" rx="16" fill="#f8fafc" stroke="#d8dee8"/>
+<text x="28" y="91" font-size="15" fill="#1f2937" font-weight="600" text-anchor="start">1차 전사</text>
+<rect x="150" y="62" width="739.2" height="46" rx="8" fill="#e8edf4" stroke="none"/>
+<rect x="151" y="62" width="187" height="46" rx="8" fill="#334155" stroke="none"/>
+<text x="245" y="91" font-size="14" fill="#ffffff" font-weight="600" text-anchor="middle">한국어</text>
+<rect x="369" y="62" width="170" height="46" rx="8" fill="#334155" stroke="none"/>
+<text x="454" y="91" font-size="14" fill="#ffffff" font-weight="600" text-anchor="middle">한국어</text>
+<text x="28" y="171" font-size="15" fill="#1f2937" font-weight="600" text-anchor="start">보완 후</text>
+<rect x="150" y="142" width="739.2" height="46" rx="8" fill="#e8edf4" stroke="none"/>
+<rect x="151" y="142" width="187" height="46" rx="8" fill="#334155" stroke="none"/>
+<text x="245" y="171" font-size="14" fill="#ffffff" font-weight="600" text-anchor="middle">한국어</text>
+<rect x="369" y="142" width="170" height="46" rx="8" fill="#334155" stroke="none"/>
+<text x="454" y="171" font-size="14" fill="#ffffff" font-weight="600" text-anchor="middle">한국어</text>
+<rect x="613" y="142" width="111" height="46" rx="8" fill="#2563eb" stroke="none"/>
+<text x="669" y="171" font-size="14" fill="#ffffff" font-weight="600" text-anchor="middle">영어</text>
+<rect x="749" y="142" width="131" height="46" rx="8" fill="#2563eb" stroke="none"/>
+<text x="815" y="171" font-size="14" fill="#ffffff" font-weight="600" text-anchor="middle">영어</text>
+<text x="745" y="91" font-size="14" fill="#475569" font-weight="500" text-anchor="middle">소리는 있지만 자막이 빈 구간</text>
+<text x="150" y="38" font-size="14" fill="#64748b" font-weight="400" text-anchor="start">한국어 다음에 영어가 나오는 15초 합성 음성</text>
+<text x="150" y="214" font-size="13" fill="#64748b" font-weight="400" text-anchor="middle">00:00</text>
+<text x="390" y="214" font-size="13" fill="#64748b" font-weight="400" text-anchor="middle">00:05</text>
+<text x="630" y="214" font-size="13" fill="#64748b" font-weight="400" text-anchor="middle">00:10</text>
+<text x="870" y="214" font-size="13" fill="#64748b" font-weight="400" text-anchor="middle">00:15</text>
+</svg>

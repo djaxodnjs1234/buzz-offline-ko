@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 308" width="960" height="308" role="img" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
+<title>Buzz 문단 보기 예시. 시작 시각, 역할, 문단과 재생 막대가 보임</title>
+<rect x="0.5" y="0.5" width="959" height="307" rx="16" fill="#f8fafc" stroke="#d8dee8"/>
+<path d="M1 44V17A16 16 0 0 1 17 1H943A16 16 0 0 1 959 17V44Z" fill="#e5e9f0"/>
+<circle cx="24" cy="23" r="6" fill="#f87171"/>
+<circle cx="44" cy="23" r="6" fill="#fbbf24"/>
+<circle cx="64" cy="23" r="6" fill="#4ade80"/>
+<text x="480" y="28" font-size="14" fill="#475569" font-weight="600" text-anchor="middle">샘플 강의.wav</text>
+<rect x="24" y="58" width="76" height="32" rx="7" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="62.0" y="79" font-size="13" fill="#1f2937" font-weight="400" text-anchor="middle">보기 ▾</text>
+<rect x="110" y="58" width="92" height="32" rx="7" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="156.0" y="79" font-size="13" fill="#1f2937" font-weight="400" text-anchor="middle">Export ▾</text>
+<rect x="212" y="58" width="138" height="32" rx="7" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="281.0" y="79" font-size="13" fill="#1f2937" font-weight="400" text-anchor="middle">Finder에서 열기</text>
+<rect x="360" y="58" width="108" height="32" rx="7" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="414.0" y="79" font-size="13" fill="#1f2937" font-weight="400" text-anchor="middle">TXT 전달 ▾</text>
+<rect x="478" y="58" width="124" height="32" rx="7" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="540.0" y="79" font-size="13" fill="#1f2937" font-weight="400" text-anchor="middle">발화자 역할 ▾</text>
+<rect x="24" y="106" width="912" height="120" rx="8" fill="#dbe7ff" stroke="none"/>
+<text x="42" y="134" font-size="15" fill="#2563eb" font-weight="600" text-anchor="start">[00:00:00]</text>
+<text x="128" y="134" font-size="15" fill="#1f2937" font-weight="600" text-anchor="start">강사</text>
+<text x="42" y="162" font-size="15" fill="#1f2937" font-weight="400" text-anchor="start">안녕하세요. 오늘은 머신러닝의 기본 개념을 살펴보겠습니다. 먼저 지도학습과 비지도학습의 차이를</text>
+<text x="42" y="186" font-size="15" fill="#1f2937" font-weight="400" text-anchor="start">설명하겠습니다. Supervised learning uses labeled examples. The model learns to map each input</text>
+<text x="42" y="210" font-size="15" fill="#1f2937" font-weight="400" text-anchor="start">to the correct answer.</text>
+<rect x="24" y="238" width="912" height="50" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<path d="M46 254v18l14-9z" fill="#2563eb"/>
+<rect x="84" y="261" width="720" height="5" rx="2" fill="#d8dee8" stroke="none"/>
+<rect x="84" y="261" width="216" height="5" rx="2" fill="#2563eb" stroke="none"/>
+<circle cx="300" cy="263.500" r="7" fill="#2563eb"/>
+<text x="918" y="268" font-size="13" fill="#64748b" font-weight="400" text-anchor="end">00:04 / 00:15</text>
+</svg>
